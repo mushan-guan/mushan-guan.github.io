@@ -22,20 +22,20 @@ classes: wide
 
 ## **Manuscripts Under Review**
 
-- UC*. †
-- CD*. †
-- C4*. †
-- Stroke+D*. †
+- UC* †
+- CD* †
+- C4* †
+- Stroke+D* †
 
 ## **Manuscript in preparation**
 
-- Stroke+V*. †
-- Stroke+H*. †
-- Stroke+M*. †
-- Stroke+C*.
-- New*.
-- AD+S*.
-- AD+Neuro*.
+- Stroke+V* †
+- Stroke+H* †
+- Stroke+M* †
+- Stroke+C*
+- New*
+- AD+S*
+- AD+Neuro*
 
 ------
 
