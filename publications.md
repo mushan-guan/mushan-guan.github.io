@@ -22,20 +22,20 @@ classes: wide
 
 ## **Manuscripts Under Review**
 
-- UCP*. <strong>†1-3</strong> 
-- CD7*. <strong>†1-2</strong>
-- C4*. <strong>†1-3</strong>
-- Stroke+Dn*. <strong>†1-2</strong>
+- UC*. †
+- CD*. †
+- C4*. †
+- Stroke+D*. †
 
 ## **Manuscript in preparation**
 
-- Stroke+VD*. <strong>†1-1</strong>
-- Stroke+He*. <strong>†1-1</strong>
-- Stroke+mi*. <strong>†1-4</strong>
-- Stroke+ce*. Co-author
-- New*. Co-author
-- AD+SS*. Co-author
-- AD+Neuro*. Co-author
+- Stroke+V*. †
+- Stroke+H*. †
+- Stroke+M*. †
+- Stroke+C*.
+- New*.
+- AD+S*.
+- AD+Neuro*.
 
 ------
 
